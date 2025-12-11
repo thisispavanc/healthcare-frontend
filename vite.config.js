@@ -7,11 +7,13 @@ export default defineConfig({
   server: {
     port: 3000,
     host: '0.0.0.0',
-    open: true
+    open: true,
+    allowedHosts: ['healthcare-frontend-3is4.onrender.com', 'localhost', '127.0.0.1']
   },
   preview: {
     port: process.env.PORT || 4173,
-    host: '0.0.0.0'
+    host: '0.0.0.0',
+    allowedHosts: ['healthcare-frontend-3is4.onrender.com', 'localhost', '127.0.0.1']
   },
   build: {
     outDir: 'build',
